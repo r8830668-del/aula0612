@@ -13,10 +13,15 @@ Boasvindas;
 //dentro da função criar uma variável para calcular a soma de dois números e um console mostrando o resultado
 //chame a função para mostrar vários resultados diferentes
 
+
 function numero(n1,n2) {
-    let numero =(n1+n2)
-    console.log('função vai ser = ${ n1 + n2 }');
-} 
-numero(10,10);
+    let numero= n1 + n2
+    console.log('função vai  ser =${n1+n2}')
+}
+calcularArea(10,5)
 //3-//Criar uma função para retornar o dobro de um valor. Precisa ter 1 parâmetro. Uma variável dentro da função. Usar'return'dentro da função. console.log vai fora da fução. 
- 
+function calcularArea(largura,altura) {
+    let area = largura * altura//erro de digitação
+    console.log('Área:', area)//outro erro
+}
+calcularArea(10,5)
